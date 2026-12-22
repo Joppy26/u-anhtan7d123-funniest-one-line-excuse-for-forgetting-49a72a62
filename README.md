@@ -6,7 +6,7 @@
 
 A deterministic one-line entry offering an excuse for forgetting to reply to a message.
 
-> Sorry, I read your message in my head, replied there, and my brain marked it sent before my thumbs got the memo.
+> Sorry, I left your text on read so long it signed a lease, and replying now would be an illegal eviction.
 
 ## Run
 
@@ -14,4 +14,4 @@ A deterministic one-line entry offering an excuse for forgetting to reply to a m
 python3 main.py
 ```
 
-This writes the line above to `/output/entry.txt`. The program is deterministic: every run produces exactly the same output.
+This writes the line above to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set). The program is deterministic: every run produces exactly the same output.
